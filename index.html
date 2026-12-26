@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Полугодовая развеска работ учеников школы дистанционного обучения Олега Леонидовича — клуб «Художка» (ХудКлуб).</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body data-page-type="index">
+    <header class="header-nav">
+        <a href="all_photos.html" class="btn">🖼️ Все</a><span class="btn btn-active" id="navListBtn">📋 Список</span>
+        
+        <div class="size-control" title="Размер превью">
+            <span>Размер</span>
+            <input type="range" id="sizeSlider" min="160" max="900" value="320" step="10">
+        </div>
+        <button id="reviewToggleBtn" class="btn btn-review" title="Режим разбора">✏️ Разбор</button>
+        <div class="settings-anchor">
+            <button id="siteSettingsBtn" class="btn btn-settings" title="Настройки отображения">⚙️</button>
+            <!-- Панель настроек отображения -->
+            <div id="site-settings-panel" class="site-settings-panel">
+                <div class="settings-title">Настройки отображения</div>
+                <label class="settings-item">
+                    <input type="checkbox" id="toggleEmptyCells">
+                    <span>Показывать пустые ячейки</span>
+                </label>
+                <label class="settings-item">
+                    <input type="checkbox" id="toggleWrap">
+                    <span>Переносить картинки</span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <canvas id="review-canvas"></canvas>
+    <div id="brush-cursor"></div>
+    <div id="review-tools">
+        <button class="btn-color" id="colorPickerBtn" title="Палитра"></button>
+        <button class="btn-eraser" id="eraserBtn" title="Ластик">Стереть</button>
+        <div class="eraser-size-control">
+            <span>⌀</span>
+            <input type="range" id="toolSize" min="2" max="50" value="10">
+        </div>
+        <button class="btn-tool" onclick="saveCanvas()">Сохранить</button>
+        <button class="btn-tool" onclick="clearCanvasConfirm()">Очистить</button>
+        <button class="btn-tool btn-exit" onclick="toggleReview()">Выйти</button>
+    </div>
+    <div id="palette-panel"><div class="palette" id="palette"></div></div>
+
+    <a href="index.html" id="fancy-list-btn" class="btn-list-fancy">📋 Список</a>
+
+    <main class="container">
+        
+<div class="page-header">
+    <h1>
+        Полугодовая развеска работ учеников школы дистанционного обучения Олега Леонидовича — клуб «Художка» (ХудКлуб).
+        <span class="page-date">26 декабря 2026 год</span>
+    </h1>
+    
+</div>
+
+<ul class="user-list">
+    
+    <li class="user-item" data-from-id="user1400016793">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1400016793" checked>
+        </label>
+        <a class="user-link" href="user_user1400016793.html?from=index">
+            <span class="list-num">01</span>
+            <span class="user-name">ieva</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user112888460">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user112888460" checked>
+        </label>
+        <a class="user-link" href="user_user112888460.html?from=index">
+            <span class="list-num">02</span>
+            <span class="user-name">Мария Буракова</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user706108351">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user706108351" checked>
+        </label>
+        <a class="user-link" href="user_user706108351.html?from=index">
+            <span class="list-num">04</span>
+            <span class="user-name">Ольга Казанцева</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user630748018">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user630748018" checked>
+        </label>
+        <a class="user-link" href="user_user630748018.html?from=index">
+            <span class="list-num">05</span>
+            <span class="user-name">Наташа</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user857555518">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user857555518" checked>
+        </label>
+        <a class="user-link" href="user_user857555518.html?from=index">
+            <span class="list-num">07</span>
+            <span class="user-name">Tata</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user5579570771">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user5579570771" checked>
+        </label>
+        <a class="user-link" href="user_user5579570771.html?from=index">
+            <span class="list-num">09</span>
+            <span class="user-name">Элла Афанасьева</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user5154548151">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user5154548151" checked>
+        </label>
+        <a class="user-link" href="user_user5154548151.html?from=index">
+            <span class="list-num">10</span>
+            <span class="user-name">Елена Богданова</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user5951201810">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user5951201810" checked>
+        </label>
+        <a class="user-link" href="user_user5951201810.html?from=index">
+            <span class="list-num">12</span>
+            <span class="user-name">Татьяна Котлярова</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user7560934540">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user7560934540" checked>
+        </label>
+        <a class="user-link" href="user_user7560934540.html?from=index">
+            <span class="list-num">13</span>
+            <span class="user-name">Елена Столбовая</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1526498781">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1526498781" checked>
+        </label>
+        <a class="user-link" href="user_user1526498781.html?from=index">
+            <span class="list-num">14</span>
+            <span class="user-name">Наталья</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1271076025">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1271076025" checked>
+        </label>
+        <a class="user-link" href="user_user1271076025.html?from=index">
+            <span class="list-num">15</span>
+            <span class="user-name">Ольга Л</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user5283328040">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user5283328040" checked>
+        </label>
+        <a class="user-link" href="user_user5283328040.html?from=index">
+            <span class="list-num">17</span>
+            <span class="user-name">Мария Корнеева</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user416091017">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user416091017" checked>
+        </label>
+        <a class="user-link" href="user_user416091017.html?from=index">
+            <span class="list-num">18</span>
+            <span class="user-name">Ольга Никитина</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user6554428600">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user6554428600" checked>
+        </label>
+        <a class="user-link" href="user_user6554428600.html?from=index">
+            <span class="list-num">20</span>
+            <span class="user-name">In The Shadows</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1430643364">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1430643364" checked>
+        </label>
+        <a class="user-link" href="user_user1430643364.html?from=index">
+            <span class="list-num">21</span>
+            <span class="user-name">🍂</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user5036278950">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user5036278950" checked>
+        </label>
+        <a class="user-link" href="user_user5036278950.html?from=index">
+            <span class="list-num">22</span>
+            <span class="user-name">Наталья К.</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user6790815942">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user6790815942" checked>
+        </label>
+        <a class="user-link" href="user_user6790815942.html?from=index">
+            <span class="list-num">27</span>
+            <span class="user-name">ЁжкинаКошка.</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1077623186">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1077623186" checked>
+        </label>
+        <a class="user-link" href="user_user1077623186.html?from=index">
+            <span class="list-num">28</span>
+            <span class="user-name">Евгения Е</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user5338590405">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user5338590405" checked>
+        </label>
+        <a class="user-link" href="user_user5338590405.html?from=index">
+            <span class="list-num">29</span>
+            <span class="user-name">Ольга Кузьмич</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user860124815">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user860124815" checked>
+        </label>
+        <a class="user-link" href="user_user860124815.html?from=index">
+            <span class="list-num">30</span>
+            <span class="user-name">Svetlana L</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1463516631">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1463516631" checked>
+        </label>
+        <a class="user-link" href="user_user1463516631.html?from=index">
+            <span class="list-num">31</span>
+            <span class="user-name">Светлана</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1484415865">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1484415865" checked>
+        </label>
+        <a class="user-link" href="user_user1484415865.html?from=index">
+            <span class="list-num">32</span>
+            <span class="user-name">Алина Ю</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1724628646">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1724628646" checked>
+        </label>
+        <a class="user-link" href="user_user1724628646.html?from=index">
+            <span class="list-num">33</span>
+            <span class="user-name">Юлия Конфектова</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1172637697">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1172637697" checked>
+        </label>
+        <a class="user-link" href="user_user1172637697.html?from=index">
+            <span class="list-num">34</span>
+            <span class="user-name">Ирина</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1010289715">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1010289715" checked>
+        </label>
+        <a class="user-link" href="user_user1010289715.html?from=index">
+            <span class="list-num">35</span>
+            <span class="user-name">Ирина</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1647516919">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1647516919" checked>
+        </label>
+        <a class="user-link" href="user_user1647516919.html?from=index">
+            <span class="list-num">36</span>
+            <span class="user-name">Онипко Людмила</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1064782066">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1064782066" checked>
+        </label>
+        <a class="user-link" href="user_user1064782066.html?from=index">
+            <span class="list-num">40</span>
+            <span class="user-name">Татьяна Семченкова</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user838231987">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user838231987" checked>
+        </label>
+        <a class="user-link" href="user_user838231987.html?from=index">
+            <span class="list-num">42</span>
+            <span class="user-name">Ирина Зубленко Ирина Зубленко</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1243367857">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1243367857" checked>
+        </label>
+        <a class="user-link" href="user_user1243367857.html?from=index">
+            <span class="list-num">44</span>
+            <span class="user-name">Ольга Oзерова</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user7757390094">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user7757390094" checked>
+        </label>
+        <a class="user-link" href="user_user7757390094.html?from=index">
+            <span class="list-num">45</span>
+            <span class="user-name">Наталья Крупицкая</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user5683728772">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user5683728772" checked>
+        </label>
+        <a class="user-link" href="user_user5683728772.html?from=index">
+            <span class="list-num">46</span>
+            <span class="user-name">Людмила</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1420327365">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1420327365" checked>
+        </label>
+        <a class="user-link" href="user_user1420327365.html?from=index">
+            <span class="list-num">48</span>
+            <span class="user-name">Нюргуяна Павлова</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user480099990">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user480099990" checked>
+        </label>
+        <a class="user-link" href="user_user480099990.html?from=index">
+            <span class="list-num">49</span>
+            <span class="user-name">Lana</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user803533213">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user803533213" checked>
+        </label>
+        <a class="user-link" href="user_user803533213.html?from=index">
+            <span class="list-num">51</span>
+            <span class="user-name">Евгения</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1621738">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1621738" checked>
+        </label>
+        <a class="user-link" href="user_user1621738.html?from=index">
+            <span class="list-num">52</span>
+            <span class="user-name">Ilya</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1066336768">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1066336768" checked>
+        </label>
+        <a class="user-link" href="user_user1066336768.html?from=index">
+            <span class="list-num">53</span>
+            <span class="user-name">Юлия Николаева</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user744473765">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user744473765" checked>
+        </label>
+        <a class="user-link" href="user_user744473765.html?from=index">
+            <span class="list-num">54</span>
+            <span class="user-name">XeniaBrigina</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user2055330940">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user2055330940" checked>
+        </label>
+        <a class="user-link" href="user_user2055330940.html?from=index">
+            <span class="list-num">55</span>
+            <span class="user-name">Светлана Евдокимова</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user547612654">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user547612654" checked>
+        </label>
+        <a class="user-link" href="user_user547612654.html?from=index">
+            <span class="list-num">56</span>
+            <span class="user-name">Мария Сазонова</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user381394350">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user381394350" checked>
+        </label>
+        <a class="user-link" href="user_user381394350.html?from=index">
+            <span class="list-num">58</span>
+            <span class="user-name">Tatiana</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user5150933712">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user5150933712" checked>
+        </label>
+        <a class="user-link" href="user_user5150933712.html?from=index">
+            <span class="list-num">60</span>
+            <span class="user-name">Анна</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user5283651108">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user5283651108" checked>
+        </label>
+        <a class="user-link" href="user_user5283651108.html?from=index">
+            <span class="list-num">62</span>
+            <span class="user-name">Светлана Цыбенко</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user915968713">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user915968713" checked>
+        </label>
+        <a class="user-link" href="user_user915968713.html?from=index">
+            <span class="list-num">63</span>
+            <span class="user-name">Ольга</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user6644889063">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user6644889063" checked>
+        </label>
+        <a class="user-link" href="user_user6644889063.html?from=index">
+            <span class="list-num">64</span>
+            <span class="user-name">Madina</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1068066262">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1068066262" checked>
+        </label>
+        <a class="user-link" href="user_user1068066262.html?from=index">
+            <span class="list-num">65</span>
+            <span class="user-name">Xenia</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user744364269">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user744364269" checked>
+        </label>
+        <a class="user-link" href="user_user744364269.html?from=index">
+            <span class="list-num">67</span>
+            <span class="user-name">Ocsana</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1193937531">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1193937531" checked>
+        </label>
+        <a class="user-link" href="user_user1193937531.html?from=index">
+            <span class="list-num">68</span>
+            <span class="user-name">Елена</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1829451472">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1829451472" checked>
+        </label>
+        <a class="user-link" href="user_user1829451472.html?from=index">
+            <span class="list-num">69</span>
+            <span class="user-name">Зинаида</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user572006563">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user572006563" checked>
+        </label>
+        <a class="user-link" href="user_user572006563.html?from=index">
+            <span class="list-num">70</span>
+            <span class="user-name">Дмитрий Шлыков</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user2085836609">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user2085836609" checked>
+        </label>
+        <a class="user-link" href="user_user2085836609.html?from=index">
+            <span class="list-num">71</span>
+            <span class="user-name">Anna Visceral</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user5989275639">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user5989275639" checked>
+        </label>
+        <a class="user-link" href="user_user5989275639.html?from=index">
+            <span class="list-num">72</span>
+            <span class="user-name">Ландыш Жемчужная</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1523871086">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1523871086" checked>
+        </label>
+        <a class="user-link" href="user_user1523871086.html?from=index">
+            <span class="list-num">73</span>
+            <span class="user-name">Ирина</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user978514637">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user978514637" checked>
+        </label>
+        <a class="user-link" href="user_user978514637.html?from=index">
+            <span class="list-num">74</span>
+            <span class="user-name">Наталья Арончик</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user1423721121">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user1423721121" checked>
+        </label>
+        <a class="user-link" href="user_user1423721121.html?from=index">
+            <span class="list-num">75</span>
+            <span class="user-name">Glorija</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user8526971601">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user8526971601" checked>
+        </label>
+        <a class="user-link" href="user_user8526971601.html?from=index">
+            <span class="list-num">76</span>
+            <span class="user-name">Olga Rosen-K</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user6382282101">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user6382282101" checked>
+        </label>
+        <a class="user-link" href="user_user6382282101.html?from=index">
+            <span class="list-num">78</span>
+            <span class="user-name">Валентина</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+    <li class="user-item" data-from-id="user438418097">
+        <label class="user-check" title="Показывать на общей выставке">
+            <input type="checkbox" class="user-vis-cb" data-from-id="user438418097" checked>
+        </label>
+        <a class="user-link" href="user_user438418097.html?from=index">
+            <span class="list-num">84</span>
+            <span class="user-name">Oksana K</span>
+            
+            <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m9 18 6-6-6-6"/>
+            </svg>
+        </a>
+    </li>
+    
+</ul>
+
+
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script src="static/js/size_slider.js"></script>
+    <script src="static/js/review.js"></script>
+    <script src="static/js/filters.js"></script>
+    <script src="static/js/site_settings.js"></script>
+    <script src="static/js/student_visibility.js"></script>
+</body>
+</html>

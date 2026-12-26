@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XeniaBrigina</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+    <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body data-page-type="user">
+    <header class="header-nav">
+        <a href="all_photos.html" class="btn">🖼️ Все</a><a href="index.html" class="btn" id="navListBtn">📋 Список</a>
+        <div class="tag-filters" id="tagFilters">
+    
+    <details class="filter-group">
+        <summary class="filter-group-btn">
+            <button type="button" class="group-master-cb" data-state="all" title="Выбрано всё" aria-label="Выбрано всё"></button>
+            <span class="filter-group-label">Живопись</span>
+            <span class="filter-count" data-category="Живопись"></span>
+            <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="m6 9 6 6 6-6"/>
+            </svg>
+        </summary>
+        <div class="filter-group-panel">
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#домашка1" data-category="Живопись" checked>
+                <span class="filter-item-label">#домашка1</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#живопись2" data-category="Живопись" checked>
+                <span class="filter-item-label">#живопись2</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#упржив1" data-category="Живопись" checked>
+                <span class="filter-item-label">#упржив1</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#живопись3" data-category="Живопись" checked>
+                <span class="filter-item-label">#живопись3</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#живопись4" data-category="Живопись" checked>
+                <span class="filter-item-label">#живопись4</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#живопись5" data-category="Живопись" checked>
+                <span class="filter-item-label">#живопись5</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#живопись6_1" data-category="Живопись" checked>
+                <span class="filter-item-label">#живопись6_1</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#живопись6_2" data-category="Живопись" checked>
+                <span class="filter-item-label">#живопись6_2</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#живопись6_3" data-category="Живопись" checked>
+                <span class="filter-item-label">#живопись6_3</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#живопись6_4" data-category="Живопись" checked>
+                <span class="filter-item-label">#живопись6_4</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#постановка1_1" data-category="Живопись" checked>
+                <span class="filter-item-label">#постановка1_1</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#постановка1_2" data-category="Живопись" checked>
+                <span class="filter-item-label">#постановка1_2</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#постановка1_3" data-category="Живопись" checked>
+                <span class="filter-item-label">#постановка1_3</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#живопись7" data-category="Живопись" checked>
+                <span class="filter-item-label">#живопись7</span>
+            </label>
+            
+        </div>
+    </details>
+    
+    <details class="filter-group">
+        <summary class="filter-group-btn">
+            <button type="button" class="group-master-cb" data-state="all" title="Выбрано всё" aria-label="Выбрано всё"></button>
+            <span class="filter-group-label">Декоративная живопись и композиция</span>
+            <span class="filter-count" data-category="Декоративная живопись и композиция"></span>
+            <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="m6 9 6 6 6-6"/>
+            </svg>
+        </summary>
+        <div class="filter-group-panel">
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#декжив1_1" data-category="Декоративная живопись и композиция" checked>
+                <span class="filter-item-label">#декжив1_1</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#декжив1_2" data-category="Декоративная живопись и композиция" checked>
+                <span class="filter-item-label">#декжив1_2</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#декжив1_3" data-category="Декоративная живопись и композиция" checked>
+                <span class="filter-item-label">#декжив1_3</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#декжив1_4" data-category="Декоративная живопись и композиция" checked>
+                <span class="filter-item-label">#декжив1_4</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#декжив1_5" data-category="Декоративная живопись и композиция" checked>
+                <span class="filter-item-label">#декжив1_5</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#стилизация1" data-category="Декоративная живопись и композиция" checked>
+                <span class="filter-item-label">#стилизация1</span>
+            </label>
+            
+        </div>
+    </details>
+    
+    <details class="filter-group">
+        <summary class="filter-group-btn">
+            <button type="button" class="group-master-cb" data-state="all" title="Выбрано всё" aria-label="Выбрано всё"></button>
+            <span class="filter-group-label">Композиция</span>
+            <span class="filter-count" data-category="Композиция"></span>
+            <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="m6 9 6 6 6-6"/>
+            </svg>
+        </summary>
+        <div class="filter-group-panel">
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#композиция1" data-category="Композиция" checked>
+                <span class="filter-item-label">#композиция1</span>
+            </label>
+            
+        </div>
+    </details>
+    
+    <details class="filter-group">
+        <summary class="filter-group-btn">
+            <button type="button" class="group-master-cb" data-state="all" title="Выбрано всё" aria-label="Выбрано всё"></button>
+            <span class="filter-group-label">Рисунок</span>
+            <span class="filter-count" data-category="Рисунок"></span>
+            <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="m6 9 6 6 6-6"/>
+            </svg>
+        </summary>
+        <div class="filter-group-panel">
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#рисунок1" data-category="Рисунок" checked>
+                <span class="filter-item-label">#рисунок1</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#рисунок2" data-category="Рисунок" checked>
+                <span class="filter-item-label">#рисунок2</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#упррис1" data-category="Рисунок" checked>
+                <span class="filter-item-label">#упррис1</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#упррис2" data-category="Рисунок" checked>
+                <span class="filter-item-label">#упррис2</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#рисунок3" data-category="Рисунок" checked>
+                <span class="filter-item-label">#рисунок3</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#упррис3" data-category="Рисунок" checked>
+                <span class="filter-item-label">#упррис3</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#упррис4" data-category="Рисунок" checked>
+                <span class="filter-item-label">#упррис4</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#штрих1" data-category="Рисунок" checked>
+                <span class="filter-item-label">#штрих1</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#рисунок4" data-category="Рисунок" checked>
+                <span class="filter-item-label">#рисунок4</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#рисунок5" data-category="Рисунок" checked>
+                <span class="filter-item-label">#рисунок5</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#рисунок6" data-category="Рисунок" checked>
+                <span class="filter-item-label">#рисунок6</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#рисцилиндр" data-category="Рисунок" checked>
+                <span class="filter-item-label">#рисцилиндр</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#рисцилиндр2" data-category="Рисунок" checked>
+                <span class="filter-item-label">#рисцилиндр2</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#рисцилиндр3" data-category="Рисунок" checked>
+                <span class="filter-item-label">#рисцилиндр3</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#рисцилиндр4" data-category="Рисунок" checked>
+                <span class="filter-item-label">#рисцилиндр4</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#рискуб1" data-category="Рисунок" checked>
+                <span class="filter-item-label">#рискуб1</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#рискуб2" data-category="Рисунок" checked>
+                <span class="filter-item-label">#рискуб2</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#рискуб3" data-category="Рисунок" checked>
+                <span class="filter-item-label">#рискуб3</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#рискуб4" data-category="Рисунок" checked>
+                <span class="filter-item-label">#рискуб4</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#штрих2" data-category="Рисунок" checked>
+                <span class="filter-item-label">#штрих2</span>
+            </label>
+            
+        </div>
+    </details>
+    
+    <details class="filter-group">
+        <summary class="filter-group-btn">
+            <button type="button" class="group-master-cb" data-state="all" title="Выбрано всё" aria-label="Выбрано всё"></button>
+            <span class="filter-group-label">Пленэр</span>
+            <span class="filter-count" data-category="Пленэр"></span>
+            <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="m6 9 6 6 6-6"/>
+            </svg>
+        </summary>
+        <div class="filter-group-panel">
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#пленэр2026" data-category="Пленэр" checked>
+                <span class="filter-item-label">#пленэр2026</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#пленэррека" data-category="Пленэр" checked>
+                <span class="filter-item-label">#пленэррека</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#пленэрнатраве" data-category="Пленэр" checked>
+                <span class="filter-item-label">#пленэрнатраве</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#пленэрфрагмент" data-category="Пленэр" checked>
+                <span class="filter-item-label">#пленэрфрагмент</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#пленэрдерево" data-category="Пленэр" checked>
+                <span class="filter-item-label">#пленэрдерево</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#пленэрдеревоцвет" data-category="Пленэр" checked>
+                <span class="filter-item-label">#пленэрдеревоцвет</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#деревоморе" data-category="Пленэр" checked>
+                <span class="filter-item-label">#деревоморе</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#дорогавполе" data-category="Пленэр" checked>
+                <span class="filter-item-label">#дорогавполе</span>
+            </label>
+            
+            <label class="filter-item">
+                <input type="checkbox" class="filter-checkbox" value="#осень26" data-category="Пленэр" checked>
+                <span class="filter-item-label">#осень26</span>
+            </label>
+            
+        </div>
+    </details>
+    
+
+    
+</div>
+        <div class="size-control" title="Размер превью">
+            <span>Размер</span>
+            <input type="range" id="sizeSlider" min="160" max="900" value="320" step="10">
+        </div>
+        <button id="reviewToggleBtn" class="btn btn-review" title="Режим разбора">✏️ Разбор</button>
+        <div class="settings-anchor">
+            <button id="siteSettingsBtn" class="btn btn-settings" title="Настройки отображения">⚙️</button>
+            <!-- Панель настроек отображения -->
+            <div id="site-settings-panel" class="site-settings-panel">
+                <div class="settings-title">Настройки отображения</div>
+                <label class="settings-item">
+                    <input type="checkbox" id="toggleEmptyCells">
+                    <span>Показывать пустые ячейки</span>
+                </label>
+                <label class="settings-item">
+                    <input type="checkbox" id="toggleWrap">
+                    <span>Переносить картинки</span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <canvas id="review-canvas"></canvas>
+    <div id="brush-cursor"></div>
+    <div id="review-tools">
+        <button class="btn-color" id="colorPickerBtn" title="Палитра"></button>
+        <button class="btn-eraser" id="eraserBtn" title="Ластик">Стереть</button>
+        <div class="eraser-size-control">
+            <span>⌀</span>
+            <input type="range" id="toolSize" min="2" max="50" value="10">
+        </div>
+        <button class="btn-tool" onclick="saveCanvas()">Сохранить</button>
+        <button class="btn-tool" onclick="clearCanvasConfirm()">Очистить</button>
+        <button class="btn-tool btn-exit" onclick="toggleReview()">Выйти</button>
+    </div>
+    <div id="palette-panel"><div class="palette" id="palette"></div></div>
+
+    <a href="index.html" id="fancy-list-btn" class="btn-list-fancy">📋 Список</a>
+
+    <main class="container">
+        
+<div class="page-header">
+    <h1>
+        <a href="#" onclick="goBackSmartly(); return false;" class="author-link" title="Вернуться назад">
+            <span class="list-num-inline">54</span>
+            XeniaBrigina
+        </a>
+    </h1>
+</div>
+
+<div class="all-authors-table">
+    <div class="author-row">
+        
+            
+            
+                <div class="author-cell empty" data-tags="#домашка1">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#домашка1</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#живопись2">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#живопись2</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#упржив1">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#упржив1</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#живопись3">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#живопись3</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#живопись4">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#живопись4</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#живопись5">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#живопись5</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#живопись6_1">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#живопись6_1</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#живопись6_2">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#живопись6_2</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#живопись6_3">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#живопись6_3</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#живопись6_4">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#живопись6_4</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#постановка1_1">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#постановка1_1</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#постановка1_2">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#постановка1_2</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#постановка1_3">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#постановка1_3</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#живопись7">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#живопись7</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#декжив1_1">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#декжив1_1</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#декжив1_2">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#декжив1_2</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#декжив1_3">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#декжив1_3</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#декжив1_4">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#декжив1_4</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#декжив1_5">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#декжив1_5</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#композиция1">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#композиция1</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                
+                    <div class="author-cell">
+                        
+                            <div class="gallery-item" data-tags="#рисунок1" >
+    <a href="assets/user744473765/p_0.jpg" data-fancybox="user_user744473765" data-caption="54. XeniaBrigina | #рисунок1" class="gallery-link">
+        <img src="assets/user744473765/p_0.jpg" loading="lazy" alt="">
+        <div class="gallery-overlay"></div>
+    </a>
+    
+    
+    <div class="tag-badge">#рисунок1</div>
+    
+</div>
+                        
+                    </div>
+                
+                    <div class="author-cell">
+                        
+                            <div class="gallery-item" data-tags="#рисунок1" >
+    <a href="assets/user744473765/p_1.jpg" data-fancybox="user_user744473765" data-caption="54. XeniaBrigina | #рисунок1" class="gallery-link">
+        <img src="assets/user744473765/p_1.jpg" loading="lazy" alt="">
+        <div class="gallery-overlay"></div>
+    </a>
+    
+    
+    <div class="tag-badge">#рисунок1</div>
+    
+</div>
+                        
+                    </div>
+                
+            
+        
+            
+            
+                
+                    <div class="author-cell">
+                        
+                            <div class="gallery-item" data-tags="#рисунок2" >
+    <a href="assets/user744473765/p_2.jpg" data-fancybox="user_user744473765" data-caption="54. XeniaBrigina | #рисунок2" class="gallery-link">
+        <img src="assets/user744473765/p_2.jpg" loading="lazy" alt="">
+        <div class="gallery-overlay"></div>
+    </a>
+    
+    
+    <div class="tag-badge">#рисунок2</div>
+    
+</div>
+                        
+                    </div>
+                
+            
+        
+            
+            
+                
+                    <div class="author-cell">
+                        
+                            <div class="gallery-item" data-tags="#упррис1" >
+    <a href="assets/user744473765/p_3.jpg" data-fancybox="user_user744473765" data-caption="54. XeniaBrigina | #упррис1" class="gallery-link">
+        <img src="assets/user744473765/p_3.jpg" loading="lazy" alt="">
+        <div class="gallery-overlay"></div>
+    </a>
+    
+    
+    <div class="tag-badge">#упррис1</div>
+    
+</div>
+                        
+                    </div>
+                
+                    <div class="author-cell">
+                        
+                            <div class="gallery-item" data-tags="#упррис1" >
+    <a href="assets/user744473765/p_4.jpg" data-fancybox="user_user744473765" data-caption="54. XeniaBrigina | #упррис1" class="gallery-link">
+        <img src="assets/user744473765/p_4.jpg" loading="lazy" alt="">
+        <div class="gallery-overlay"></div>
+    </a>
+    
+    
+    <div class="tag-badge">#упррис1</div>
+    
+</div>
+                        
+                    </div>
+                
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#упррис2">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#упррис2</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#рисунок3">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#рисунок3</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#упррис3">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#упррис3</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#упррис4">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#упррис4</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#штрих1">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#штрих1</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#рисунок4">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#рисунок4</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#рисунок5">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#рисунок5</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#рисунок6">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#рисунок6</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#рисцилиндр">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#рисцилиндр</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#рисцилиндр2">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#рисцилиндр2</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#рисцилиндр3">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#рисцилиндр3</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#рисцилиндр4">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#рисцилиндр4</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#рискуб1">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#рискуб1</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#рискуб2">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#рискуб2</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#рискуб3">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#рискуб3</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#рискуб4">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#рискуб4</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#штрих2">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#штрих2</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#пленэр2026">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#пленэр2026</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#пленэррека">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#пленэррека</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#пленэрнатраве">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#пленэрнатраве</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#пленэрфрагмент">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#пленэрфрагмент</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#пленэрдерево">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#пленэрдерево</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#пленэрдеревоцвет">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#пленэрдеревоцвет</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#деревоморе">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#деревоморе</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#дорогавполе">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#дорогавполе</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#осень26">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#осень26</div>
+                    </div>
+                </div>
+            
+        
+            
+            
+                <div class="author-cell empty" data-tags="#стилизация1">
+                    <div class="empty-cell">
+                        <div class="empty-box"></div>
+                        <div class="tag-badge">#стилизация1</div>
+                    </div>
+                </div>
+            
+        
+    </div>
+</div>
+
+<script>
+    function goBackSmartly() {
+        const urlParams = new URLSearchParams(window.location.search);
+        const fromPage = urlParams.get('from');
+        if (fromPage === 'all') {
+            window.history.back();
+        } else {
+            window.location.href = 'all_photos.html';
+        }
+    }
+</script>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script src="static/js/size_slider.js"></script>
+    <script src="static/js/review.js"></script>
+    <script src="static/js/filters.js"></script>
+    <script src="static/js/site_settings.js"></script>
+    <script src="static/js/student_visibility.js"></script>
+</body>
+</html>
